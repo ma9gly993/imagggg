@@ -11,7 +11,7 @@ IMAGES_SRC = KP_COW_ROOT / "images"
 LABELS_SRC = KP_COW_ROOT / "labels"
 IMAGES_DST = ROOT / "kp_cow" / "train" / "images"
 OUT_TSV = ROOT / "learn_tasks" / "kp_cow_golden.tsv"
-GITHUB_BASE = "https://raw.githubusercontent.com/ma9gly993/imagggg/refs/heads/main/"
+GITHUB_BASE = "https://raw.githubusercontent.com/ma9gly993/imagggg/refs/heads/kp-cow-golden-tsv/"
 
 IMAGE_NAMES = [
     "camera_0_2024-08-12-13-59-32_jpg.rf.646254445a799b2dbf804bb51ebf31a8.jpg",
